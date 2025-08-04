@@ -1,0 +1,75 @@
+2025-08-01 09:57:27 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\2414344\eclipse-workspace\Automation\master.xml"
+2025-08-01 09:57:27 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2414344\eclipse-workspace\Automation\master.xml] otherwise TestNG may fail or not work as expected.
+2025-08-01 09:58:47 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\2414344\eclipse-workspace\Automation\master.xml"
+2025-08-01 09:58:47 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2414344\eclipse-workspace\Automation\master.xml] otherwise TestNG may fail or not work as expected.
+2025-08-01 10:17:20 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\2414344\eclipse-workspace\Automation\master.xml"
+2025-08-01 10:17:20 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2414344\eclipse-workspace\Automation\master.xml] otherwise TestNG may fail or not work as expected.
+2025-08-01 10:21:47 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\2414344\eclipse-workspace\Automation\master.xml"
+2025-08-01 10:21:47 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2414344\eclipse-workspace\Automation\master.xml] otherwise TestNG may fail or not work as expected.
+2025-08-01 10:34:27 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\2414344\eclipse-workspace\Automation\master.xml"
+2025-08-01 10:34:27 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2414344\eclipse-workspace\Automation\master.xml] otherwise TestNG may fail or not work as expected.
+2025-08-01 10:36:34 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\2414344\eclipse-workspace\Automation\master.xml"
+2025-08-01 10:36:34 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2414344\eclipse-workspace\Automation\master.xml] otherwise TestNG may fail or not work as expected.
+2025-08-01 10:39:08 INFO  testCase:20 - *** starting Test Case ***
+2025-08-01 10:39:09 INFO  testCase:25 - *** Clicked My account ***
+2025-08-01 10:39:10 INFO  testCase:27 - *** Clicked register ***
+2025-08-01 10:39:11 INFO  testCase:44 - Validating expected message..
+2025-08-01 10:45:00 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\2414344\eclipse-workspace\Automation\master.xml"
+2025-08-01 10:45:00 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2414344\eclipse-workspace\Automation\master.xml] otherwise TestNG may fail or not work as expected.
+2025-08-01 11:12:07 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\2414344\eclipse-workspace\Automation\master.xml"
+2025-08-01 11:12:07 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2414344\eclipse-workspace\Automation\master.xml] otherwise TestNG may fail or not work as expected.
+2025-08-01 11:32:49 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\2414344\eclipse-workspace\Automation\master.xml"
+2025-08-01 11:32:49 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2414344\eclipse-workspace\Automation\master.xml] otherwise TestNG may fail or not work as expected.
+2025-08-01 14:42:39 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\2414344\eclipse-workspace\Automation\crossbrowser.xml"
+2025-08-01 14:42:39 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2414344\eclipse-workspace\Automation\crossbrowser.xml] otherwise TestNG may fail or not work as expected.
+2025-08-01 14:42:39 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\2414344\eclipse-workspace\Automation\crossbrowser.xml
+
+2025-08-01 14:44:02 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\2414344\eclipse-workspace\Automation\crossbrowser.xml"
+2025-08-01 14:44:02 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2414344\eclipse-workspace\Automation\crossbrowser.xml] otherwise TestNG may fail or not work as expected.
+2025-08-01 14:44:03 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\2414344\eclipse-workspace\Automation\crossbrowser.xml
+
+2025-08-01 14:44:18 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\2414344\eclipse-workspace\Automation\master.xml"
+2025-08-01 14:44:18 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2414344\eclipse-workspace\Automation\master.xml] otherwise TestNG may fail or not work as expected.
+2025-08-01 14:47:38 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\2414344\eclipse-workspace\Automation\master.xml"
+2025-08-01 14:47:38 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2414344\eclipse-workspace\Automation\master.xml] otherwise TestNG may fail or not work as expected.
+2025-08-01 14:47:38 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\2414344\eclipse-workspace\Automation\master.xml
+
+2025-08-01 14:48:09 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\2414344\eclipse-workspace\Automation\testng.xml"
+2025-08-01 14:48:09 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2414344\eclipse-workspace\Automation\testng.xml] otherwise TestNG may fail or not work as expected.
+2025-08-01 14:48:09 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\2414344\eclipse-workspace\Automation\testng.xml
+
+2025-08-01 14:48:25 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\2414344\eclipse-workspace\Automation\crossbrowser.xml"
+2025-08-01 14:48:25 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2414344\eclipse-workspace\Automation\crossbrowser.xml] otherwise TestNG may fail or not work as expected.
+2025-08-01 14:48:25 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\2414344\eclipse-workspace\Automation\crossbrowser.xml
+
+2025-08-01 14:49:06 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\2414344\eclipse-workspace\Automation\crossbrowser.xml"
+2025-08-01 14:49:06 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2414344\eclipse-workspace\Automation\crossbrowser.xml] otherwise TestNG may fail or not work as expected.
+2025-08-01 14:49:07 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\2414344\eclipse-workspace\Automation\crossbrowser.xml
+
+2025-08-01 14:49:26 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\2414344\eclipse-workspace\Automation\testng.xml"
+2025-08-01 14:49:26 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2414344\eclipse-workspace\Automation\testng.xml] otherwise TestNG may fail or not work as expected.
+2025-08-01 14:49:26 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\2414344\eclipse-workspace\Automation\testng.xml
+
+2025-08-01 14:49:46 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\2414344\eclipse-workspace\Automation\testng.xml"
+2025-08-01 14:49:46 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2414344\eclipse-workspace\Automation\testng.xml] otherwise TestNG may fail or not work as expected.
+2025-08-01 14:49:47 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\2414344\eclipse-workspace\Automation\testng.xml
+
+2025-08-01 14:56:10 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\2414344\eclipse-workspace\Automation\master.xml"
+2025-08-01 14:56:10 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2414344\eclipse-workspace\Automation\master.xml] otherwise TestNG may fail or not work as expected.
+2025-08-01 14:56:10 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\2414344\eclipse-workspace\Automation\master.xml
+
+2025-08-01 14:56:18 INFO  testCase:20 - *** starting Test Case ***
+2025-08-01 14:56:19 INFO  testCase:25 - *** Clicked My account ***
+2025-08-01 14:56:19 INFO  testCase:27 - *** Clicked register ***
+2025-08-01 14:56:21 INFO  testCase:44 - Validating expected message..
+2025-08-01 14:56:27 INFO  Login_Test:17 - ------Starting test 
+2025-08-01 14:56:30 INFO  Login_Test:36 - -----finised test

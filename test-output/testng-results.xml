@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-01T14:56:10 IST" name="Suite" finished-at="2025-08-01T14:56:30 IST" duration-ms="20179">
+    <groups>
+      <group name="Master">
+        <method signature="Login_Test.verify()[pri:0, instance:TestCase.Login_Test@14d14731]" name="verify" class="TestCase.Login_Test"/>
+        <method signature="testCase.verify_account_registration()[pri:0, instance:TestCase.testCase@32c8e539]" name="verify_account_registration" class="TestCase.testCase"/>
+      </group> <!-- Master -->
+      <group name="Sanity">
+        <method signature="Login_Test.verify()[pri:0, instance:TestCase.Login_Test@14d14731]" name="verify" class="TestCase.Login_Test"/>
+      </group> <!-- Sanity -->
+      <group name="Regression">
+        <method signature="testCase.verify_account_registration()[pri:0, instance:TestCase.testCase@32c8e539]" name="verify_account_registration" class="TestCase.testCase"/>
+      </group> <!-- Regression -->
+    </groups>
+    <test started-at="2025-08-01T14:56:10 IST" name="chrome" finished-at="2025-08-01T14:56:30 IST" duration-ms="20179">
+      <class name="TestCase.Login_Test">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:TestCase.Login_Test@14d14731]" started-at="2025-08-01T14:56:21 IST" name="setup" finished-at="2025-08-01T14:56:27 IST" duration-ms="6489" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify()[pri:0, instance:TestCase.Login_Test@14d14731]" started-at="2025-08-01T14:56:27 IST" name="verify" finished-at="2025-08-01T14:56:30 IST" duration-ms="2042" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCase.Login_Test@14d14731]" started-at="2025-08-01T14:56:30 IST" name="tearDown" finished-at="2025-08-01T14:56:30 IST" duration-ms="391" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCase.Login_Test -->
+      <class name="TestCase.testCase">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:TestCase.testCase@32c8e539]" started-at="2025-08-01T14:56:10 IST" name="setup" finished-at="2025-08-01T14:56:18 IST" duration-ms="8431" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_account_registration()[pri:0, instance:TestCase.testCase@32c8e539]" started-at="2025-08-01T14:56:18 IST" name="verify_account_registration" finished-at="2025-08-01T14:56:21 IST" duration-ms="2490" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_registration -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCase.testCase@32c8e539]" started-at="2025-08-01T14:56:21 IST" name="tearDown" finished-at="2025-08-01T14:56:21 IST" duration-ms="284" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCase.testCase -->
+    </test> <!-- chrome -->
+  </suite> <!-- Suite -->
+</testng-results>
